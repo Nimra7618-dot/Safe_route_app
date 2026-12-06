@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Safe Route</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_title">SAFE ROUTE</string>
+    <string name="splash_subtitle">Your Journey, Your Safety</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Login to continue your journey</string>
+    <string name="email_hint">Enter your email</string>
+    <string name="password_hint">Enter your password</string>
+    <string name="login_button">Login</string>
+    <string name="register_link">Create an Account</string>
+    <string name="forgot_password">Forgot Password?</string>
+
+    <!-- Registration Screen -->
+    <string name="register_title">Create Account</string>
+    <string name="name_hint">Enter your full name</string>
+    <string name="confirm_password_hint">Confirm your password</string>
+    <string name="register_button">Register</string>
+
+    <!-- Forgot Password -->
+    <string name="forgot_title">Forgot Password</string>
+    <string name="recover_button">Recover Password</string>
+
+    <!-- Reset Password -->
+    <string name="reset_title">Reset Password</string>
+    <string name="new_password_hint">Enter new password</string>
+    <string name="reset_button">Reset Password</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Your Journey, Your Safety.</string>
+    <string name="route_finder">Find Your Route</string>
+    <string name="safe_places">Safe Places</string>
+    <string name="emergency">Emergency</string>
+    <string name="emergency_contacts">Emergency Contacts</string>
+    <string name="safety_tips">Safety Tips</string>
+    <string name="my_profile">My Profile</string>
+
+    <!-- Profile -->
+    <string name="logout">Logout</string>
+    <string name="profile_title">My Profile</string>
+</resources>
